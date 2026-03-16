@@ -1,0 +1,1 @@
+fastapi>=0.95.0\nuvicorn>=0.22.0\ngunicorn>=20.1.0\npydantic>=1.10.0\npytest>=7.3.0\nhttpx>=0.24.0
